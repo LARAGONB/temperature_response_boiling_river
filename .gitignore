@@ -1,0 +1,9 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+data/worldclim/
+data/
+results/
+documents/
+protocols/
